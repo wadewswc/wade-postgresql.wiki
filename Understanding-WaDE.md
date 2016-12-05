@@ -10,14 +10,14 @@ Within the WaDE framework, data are not transferred to a central repository, but
 
 <p align="center">
 </img>
-[[https://github.com/wadewswc/wade-mssql/blob/master/wiki/System%20Architecture.PNG]]
+[[https://github.com/wadewswc/wade-postgresql/blob/master/wiki/System%20Architecture.PNG]]
 </p>
 <p align="center"><b>
 Figure 1. Generalized System Architecture Diagram for States' In-House WaDE Applications
 </b></p>
 <p align="center">
 </img>
-[[https://github.com/wadewswc/wade-mssql/blob/master/wiki/System%20Architecture%20Cloud.PNG]]
+[[https://github.com/wadewswc/wade-postgresql/blob/master/wiki/System%20Architecture%20Cloud.PNG]]
 </p>
 <p align="center"><b>
 Figure 2. Generalized System Architecture Diagram for States' Cloud-based WaDE Applications
